@@ -1,0 +1,10 @@
+# trace-dig-method
+
+> A general research and reasoning methodology — "a conclusion is an entry point, not the answer." Four layers of digging (conclusion → source → mechanism → root cause → actionable), evidence grading at every layer.
+
+## Key documents
+
+- [README.md](README.md): Methodology overview and quick guide.
+- [method.md](method.md): The complete four-layer digging method — what to search, how to verify, how to converge.
+- [examples/consumer-psychology.md](examples/consumer-psychology.md): Worked example in consumer psychology research.
+- [examples/skill-design.md](examples/skill-design.md): Worked example in designing AI agent skills.
