@@ -8,3 +8,4 @@
 - [method.md](method.md): The complete four-layer digging method — what to search, how to verify, how to converge.
 - [examples/consumer-psychology.md](examples/consumer-psychology.md): Worked example in consumer psychology research.
 - [examples/skill-design.md](examples/skill-design.md): Worked example in designing AI agent skills.
+- [examples/ai-memory-analysis.md](examples/ai-memory-analysis.md): Worked example — AI memory market analysis.
