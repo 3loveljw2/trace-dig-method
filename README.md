@@ -1,5 +1,7 @@
 # 溯源深挖法 · Trace-Dig Method
 
+[![Docs Check](https://github.com/3loveljw2/trace-dig-method/actions/workflows/docs-check.yml/badge.svg)](https://github.com/3loveljw2/trace-dig-method/actions/workflows/docs-check.yml)
+
 > **结论是入口，不是答案。**
 
 一套通用的研究推理方法论：任何领域的问题挖掘（市场分析 / 用户研究 / 技能设计 / 产品定位 / 消费心理），都可以用它从"二手结论"一路溯源到"可行动的根因"。
