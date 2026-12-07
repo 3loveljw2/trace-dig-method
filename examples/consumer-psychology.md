@@ -27,3 +27,35 @@
 - 第3层 机制：反撞衫 / 自我表达 / 共创 🟡
 - 第4层 根因：消费主权意识 🟡
 - **收敛 可行动：定制线"另一半由你完成"（参与共创、独一份）**
+
+---
+
+# Worked Example A: Consumer Psychology (Tiered Customer Segments × Trace-and-Dig)
+
+> Goal: what does each of the three tiers of a niche handcrafted light-luxury brand lack?
+
+> ⚠️ **Teaching disclaimer**: this example demonstrates the format and flow of the Trace-and-Dig method; the layer labels (🟢/🟡) are **illustrative** — showing how evidence grading should be marked, not claiming this example has completed full tracing. In real use, every 🟢 must cite a checkable source (report name/link/data origin), 🟡 must note research/theoretical basis, and 🔴 must be explicitly labeled speculation. A fully traced example is in the discipline clauses of method.md.
+
+## Segment ① Ordinary young people (a few hundred yuan)
+
+- Layer 1 surface conclusion: buys good-looking, inexpensive small items 🟡
+- Layer 2 source: self-reward consumption reports 🟢
+- Layer 3 mechanism: instant gratification 🟡
+- Layer 4 root cause: stress compensation 🟡
+- **Converge · Actionable: a small-items line as a zero-pressure entry point (low threshold, instant satisfaction)**
+
+## Segment ② Somewhat affluent (1,000+ yuan)
+
+- Layer 1 surface conclusion: quality + identity 🟡
+- Layer 2 source: light-luxury consumption research 🟢
+- Layer 3 mechanism: commuting dignity 🟡
+- Layer 4 root cause: middle-class anxiety (fearing cheapness and gaudiness alike) 🟡
+- **Converge · Actionable: a commuter line with restrained premium feel (understated, durable, with a story to tell)**
+
+## Segment ③ High-net-worth (handcrafted light luxury)
+
+- Layer 1 surface conclusion: uniqueness + handcrafted value 🟡
+- Layer 2 source: uniqueness-demand theory / IKEA effect 🟡
+- Layer 3 mechanism: anti-collision / self-expression / co-creation 🟡
+- Layer 4 root cause: consumption-sovereignty awareness 🟡
+- **Converge · Actionable: a custom line "the other half is finished by you" (participatory co-creation, one of a kind)**
