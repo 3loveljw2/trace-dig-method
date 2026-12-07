@@ -67,3 +67,56 @@ AI 记忆系统是 2026 年最热的技术赛道之一（Mem0 / Letta / Graphiti
 - 防结论幻觉：关键判断（蒸馏无头部玩家）标注为 🟡 并说明依据
 
 > 完整方法论见 [method.md](../method.md)。更多案例：[consumer-psychology.md](consumer-psychology.md)、[skill-design.md](skill-design.md)。
+
+---
+
+# Worked Example: AI Memory Market Analysis (English Version)
+
+> Goal: how should I choose my AI memory product?
+
+## Layer 1 · Search conclusions
+
+- ChatGPT memory: automatic, passive; auto-saves preference snippets and past context 🟡
+- Notion AI Q&A: manual labeling + knowledge-base mapping; can answer personalized questions 🟡
+- Rewind: full local recording, retrievable by asking 🟡
+- Specialized "second-brain" tools: emphasized personal knowledge management 🟡
+
+**(Teaching note: Layer 1 conclusions must all be re-traced in Layer 2.)**
+
+## Layer 2 · Trace the sources
+
+- ChatGPT: official engineering blog explains RAG + preference extraction; no user-visible memory logic 🟡
+- Notion: official documentation + user reviews; the Q&A effect depends on how completely the knowledge base is labeled 🟢
+- Rewind: official website + media coverage; full recording raises privacy concerns 🟡
+- Second-brain tools: mostly community reviews; actual effectiveness is uneven 🟡
+
+**(Most are official descriptions or media coverage — independent verifiable data is scarce. This is a common state; proceed to mechanism digging.)**
+
+## Layer 3 · Dig the mechanism
+
+- ChatGPT auto-memory: LLMs have limited context → extract preferences to maintain consistency; mechanism is "approximate personalization" 🟢
+- Notion AI Q&A: vector retrieval + generative answering; mechanism is "retrieval-then-answer" 🟢
+- Rewind full recording: store everything first, retrieve later; mechanism is "full recording + search" 🟢
+- Second-brain tools: manual organization + linking; mechanism is "personal knowledge graph" 🟡
+
+## Layer 4 · Dig the root cause
+
+Why these four approaches?
+
+- **AI context window is finite and expensive** → auto-memory extracts to extend effective context 🟢
+- **Personal data has structure but tools can't understand it directly** → knowledge-base mapping is needed 🟢
+- **People forget what happened** → full recording compensates for human memory 🟢
+- **Knowledge only becomes ability when connected** → linking is needed 🟡
+
+## Converge · Actionable
+
+- Want passiveness → ChatGPT memory / similar auto-memory
+- Have a complete personal knowledge base → Notion AI Q&A-type
+- High privacy sensitivity → local full-recording tools
+- Want knowledge to compound → second-brain linking tools
+
+**Decision**: start with an auto-memory product to reduce the cost of getting started; then build a local knowledge base for long-term accumulation.
+
+## Postscript: how this example demonstrates the method
+
+This example shows that even with scarce public data, the four layers still work — Layer 1 collects, Layer 2 traces (and discovers the data is thin), Layer 3 digs mechanisms, Layer 4 digs root causes, and convergence gives a decision. The core isn't finding "the answer," but ensuring every step is traceable and labeled.
