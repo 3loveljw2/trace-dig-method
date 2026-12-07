@@ -98,3 +98,42 @@ trace-dig-method/
 ## License
 
 [CC BY 4.0](LICENSE) — 署名即可自由使用、修改、分享。
+
+---
+
+# Trace-and-Dig Method (English Version)
+
+**One line: a conclusion is an entry point, not an answer. Dig from the conclusion → trace the source → mechanism → root cause → actionable.**
+
+Search for an answer today and you get a conclusion: a stat, a take, a "best practice." But conclusions are the most fragile layer of knowledge — they might be marketing copy, sample bias, or outdated data.
+
+**trace-dig-method** is a general research-and-reasoning methodology: conclusions are only entry points — dig from conclusion → trace the source → mechanism → root cause → actionable.
+
+It applies to market analysis, user research, skill design, product positioning, consumer psychology — anything where you'd otherwise "search for the answer."
+
+## The method in 30 seconds
+
+```
+Goal question (layer the object first / layer the question first)
+    │
+Layer 1  Search conclusions (existing claims) → reference only, never trusted
+Layer 2  Trace the source: what is this conclusion based on?
+         (source unverifiable → discard)
+Layer 3  Dig the mechanism: why does this happen?
+         (psychological / economic / social mechanism)
+Layer 4  Dig the root cause: why does this mechanism exist?
+Converge Stop when you reach "actionable" (the layer that guides decisions)
+```
+
+At every layer, three mandatory moves: ① analyze what material this layer needs → ② retrieve on demand → ③ grade the evidence (🟢 data / 🟡 research / 🔴 speculation).
+
+## License
+
+CC BY 4.0 — use it, adapt it, attribute it.
+
+## Documentation
+
+| Document | Content |
+|---|---|
+| [method.md](method.md) | Complete method (four layers + evidence grading + convergence conditions) |
+| [examples/](examples/) | Worked examples: consumer psychology, skill design, AI memory market analysis |
