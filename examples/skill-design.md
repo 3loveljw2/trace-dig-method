@@ -15,3 +15,23 @@
 - 有明确的输入/输出契约
 - 可验证（有 SOP、有验收标准）
 - 可迭代（版本管理、经验蒸馏回流）
+
+---
+
+# Worked Example B: Skill Design (how to build an AI skill)
+
+> Goal: how should a given AI skill be built?
+
+- Layer 1: search conclusions on "how to build a skill" (official guides etc.) → reference only
+- Layer 2: trace the basis of those conclusions (official engineering blogs/courses) → adopt what has a basis
+- Layer 3: dig the mechanism — why progressive disclosure? → token efficiency + trigger accuracy
+- Layer 4: dig the root cause — agent context is finite → on-demand loading is the optimal solution
+- **Converge: an eight-phase SOP (Use Case → Retrieval → Solution Confirmation → Decomposition → Practice Validation → Settling → Archiving → Distillation)**
+
+## Corollary: what makes a good skill
+
+- Clear trigger conditions (when to use it, and when not to)
+- On-demand content loading (don't pile all knowledge into the context)
+- A clear input/output contract
+- Verifiable (has an SOP and acceptance criteria)
+- Iterable (versioning, experience-distillation backflow)
