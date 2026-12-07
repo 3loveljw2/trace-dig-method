@@ -70,3 +70,49 @@
 ── 第4层 根因：____（证据：🟡/🔴）
 ── 收敛 可行动结论：____（对应客群/场景的动作）
 ```
+
+---
+
+# Complete Method (English Version)
+
+## Layering: two ways to frame the goal
+
+**A. Layer the object first** — clarify what you're digging into (a problem, a brand, a skill, a field), then ask questions layer by layer.
+**B. Layer the question first** — clarify what decision this digging serves, then find the right object to dig.
+
+Choose per situation: urgent decisions → B first; long-term topics → A first.
+
+## The four layers + convergence
+
+| Layer | What to do | What to get |
+|---|---|---|
+| 1 Conclusion | Collect all existing claims (search, reports, expert opinions) | Conclusion inventory (reference only, never trusted) |
+| 2 Source | For every conclusion, trace its basis (sample size, time, methodology, stakeholder) | Basis grading (keep what has a verifiable basis; discard what doesn't) |
+| 3 Mechanism | Ask "why does this happen?" repeatedly; decompose into psychological/economic/social mechanisms | Mechanism map (a chain of causes and effects) |
+| 4 Root cause | Ask "why does this mechanism exist?" repeatedly; trace to fundamental drivers | Root-cause statement (the deepest "why") |
+| Converge | Translate "why" into "what to do next" | Actionable conclusions (decision-guiding) |
+
+**Convergence conditions**: ① can it guide an actual decision? ② is the cost of digging further higher than the value? ③ do further layers no longer change decisions?
+
+## At every layer, three mandatory moves
+
+1. **Analyze what material this layer needs** — list material requirements before acting.
+2. **Retrieve on demand** — search only for what this layer needs; don't hoard.
+3. **Grade the evidence** — 🟢 data (verifiable figures / firsthand experience) / 🟡 research (papers, expert views) / 🔴 speculation (logical inference). Every piece of material must be labeled.
+
+## The four disciplines (anti-failure rules)
+
+1. **Conclusions are hypotheses only** — check the basis before citing; unverifiable basis → not adopted.
+2. **Stop when actionable** — this isn't infinite digging; converge when it converts into a decision.
+3. **Guard against conclusion-hallucination** — distinguish "someone said it" from "I verified it"; cross-check any claim across ≥2 independent sources.
+4. **Mark uncertainty** — speculation is explicitly labeled "speculation," never blended into fact.
+
+## Combining with three thinking modes
+
+| Perspective | Focus | Best at |
+|---|---|---|
+| Mass perspective | Target group's general psychology/behavior | Layers 1–2 (conclusions + sources) |
+| Efficiency thinking | Mechanisms and essence | Layers 3–4 (mechanism/root cause) |
+| Self-questioning | Applicability and boundaries | Convergence layer (actionable check) |
+
+Cross the three: **consensus points = most trustworthy; divergence points = most worth verifying.**
