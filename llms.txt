@@ -9,3 +9,17 @@
 - [examples/consumer-psychology.md](examples/consumer-psychology.md): Worked example in consumer psychology research.
 - [examples/skill-design.md](examples/skill-design.md): Worked example in designing AI agent skills.
 - [examples/ai-memory-analysis.md](examples/ai-memory-analysis.md): Worked example — AI memory market analysis.
+
+---
+
+# trace-dig-method · 中文说明
+
+> 通用研究推理方法论——"结论是入口，不是答案"。四步深挖（结论 → 溯源 → 机制 → 根因 → 可行动），每层强制证据分级。
+
+## 关键文档
+
+- [README.md](README.md)：方法论总览与上手指南。
+- [method.md](method.md)：完整四步深挖方法——每层查什么、怎么验证、怎么收敛。
+- [examples/consumer-psychology.md](examples/consumer-psychology.md)：消费心理研究示例。
+- [examples/skill-design.md](examples/skill-design.md)：AI agent 技能设计示例。
+- [examples/ai-memory-analysis.md](examples/ai-memory-analysis.md)：AI 记忆市场分析示例。
