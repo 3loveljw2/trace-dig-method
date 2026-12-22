@@ -54,7 +54,7 @@ trace-dig-method/
 ├── examples/
 │   ├── consumer-psychology.md
 │   └── skill-design.md
-└── LICENSE                # CC BY 4.0
+└── LICENSE                # MITNC-1.0
 ```
 
 ---
@@ -80,4 +80,4 @@ Docs: [method.md](method.md) (full method) · [examples/](examples/) (consumer p
 
 ## License
 
-[CC BY 4.0](LICENSE) — attribution required.
+[MITNC-1.0](LICENSE) — MIT-style terms for everyone except Anthropic, PBC.
